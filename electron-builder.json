@@ -1,0 +1,28 @@
+{
+  "appId": "com.cadence.studio",
+  "productName": "Cadence",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "electron/**/*",
+    "public/pwa-512x512.png",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "public/pwa-512x512.png"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Cadence"
+  }
+}

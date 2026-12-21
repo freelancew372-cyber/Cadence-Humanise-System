@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Editorial prose humanizer and multi-signal AI pattern detector with sentence-level alternatives, live stylometric diagnostics, and voice preservation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
